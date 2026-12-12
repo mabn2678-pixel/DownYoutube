@@ -10,7 +10,7 @@ on:
 jobs:
   build:
     name: Compile Rust AdBlock JNI & Assemble APKs
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout repository
@@ -27,7 +27,9 @@ jobs:
           workspaces: "rust/adblock_jni -> target"
 
       - name: Install cargo-ndk
-        uses: taiki-e/install-action@cargo-ndk
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-ndk
 
       - name: Configure Android NDK
         run: |

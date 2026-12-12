@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity & 4-Tab Navigation -->
+    <string name="app_name">MediaForge</string>
+    <string name="app_tagline">Natives yt-dlp-, FFmpeg- &amp; aria2c-Medienstudio</string>
+    <string name="share_popup_label">MediaForge Schnell-Download</string>
+    <string name="nav_home">Start</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_studio">AI &amp; Setup</string>
+
+    <!-- Splash & Engine Initialization -->
+    <string name="splash_initializing_engine">Initialisiere yt-dlp, FFmpeg &amp; aria2c…</string>
+    <string name="splash_engine_ready">Native Engine bereit • %1$s</string>
+    <string name="splash_engine_fallback">Fallback-Modus aktiv</string>
+
+    <!-- 4-Step First-Launch Onboarding -->
+    <string name="onboarding_skip">Überspringen</string>
+    <string name="onboarding_next">Weiter</string>
+    <string name="onboarding_back">Zurück</string>
+    <string name="onboarding_finish">MediaForge starten</string>
+    <string name="onboarding_step_indicator">Schritt %1$d von 4</string>
+    <string name="onboarding_lang_title">Sprache wählen</string>
+    <string name="onboarding_lang_subtitle">Sofortige Live-Vorschau für RTL/LTR ohne Neustart.</string>
+    <string name="onboarding_theme_title">Design anpassen</string>
+    <string name="onboarding_theme_subtitle">Wähle Hell, Dunkel oder AMOLED-Schwarz, Farbpalette und Schriftart.</string>
+    <string name="onboarding_share_title">Sofortiges YouTube-Teilen-Popup</string>
+    <string name="onboarding_share_subtitle">Tippe in YouTube, TikTok oder Instagram auf Teilen — MediaForge erscheint direkt darüber mit exakten MB-Größen und .srt-Untertiteln.</string>
+    <string name="onboarding_share_step_1">1. Öffne ein Video in YouTube und tippe auf Teilen</string>
+    <string name="onboarding_share_step_2">2. Wähle MediaForge Schnell-Download im Teilen-Menü</string>
+    <string name="onboarding_share_step_3">3. Qualität, Tonspur &amp; .srt wählen — Download läuft im Hintergrund</string>
+    <string name="onboarding_perm_title">Berechtigungen &amp; Zielordner</string>
+    <string name="onboarding_perm_subtitle">Aktiviere Fortschritts-Benachrichtigungen und wähle deinen Standard-Speicherordner.</string>
+    <string name="onboarding_perm_notifications">Benachrichtigungen erlauben</string>
+    <string name="onboarding_perm_notifications_granted">Benachrichtigungen aktiv</string>
+    <string name="onboarding_perm_storage">Speicherzugriff erlauben</string>
+    <string name="onboarding_perm_storage_granted">Speicherzugriff gewährt</string>
+
+    <!-- Home & Smart Router -->
+    <string name="home_smart_router_title">Smarter Link-Router</string>
+    <string name="home_url_hint">YouTube-Video, Playlist, Facebook, Instagram, TikTok, X oder VK einfügen…</string>
+    <string name="home_analyze_action">Analysieren &amp; Routen</string>
+    <string name="home_analyzing">Prüfe Größen &amp; Spuren…</string>
+    <string name="home_open_playlist_action">Playlist-Studio öffnen</string>
+    <string name="home_social_unit_title">Social-Media-Turbo (aria2c 16×)</string>
+    <string name="home_social_unit_subtitle">Unterstützt Facebook, Instagram, TikTok, X/Twitter &amp; VK mit automatischer Impersonation und sauberen Dateinamen.</string>
+    <string name="home_social_download_action">Mit aria2c 16× laden</string>
+    <string name="home_preview_share_sheet">Schnell-Download-Sheet öffnen</string>
+    <string name="home_recent_active_title">Aktive Downloads</string>
+    <string name="home_view_all_downloads">Alle anzeigen</string>
+    <string name="forge_active_count_badge">%1$d AKTIV</string>
+    <string name="forge_empty_queue_title">Keine aktiven Downloads</string>
+    <string name="forge_empty_queue_subtitle">Link oben einfügen oder direkt aus YouTube teilen, um im Hintergrund zu laden.</string>
+    <string name="forge_queued_banner">Im Vordergrund-Dienst eingereiht • %1$s</string>
+    <string name="forge_core_version">KERN %1$s</string>
+    <string name="forge_eta_label">Restzeit %1$s</string>
+
+    <!-- Format Preset Titles -->
+    <string name="preset_video_4k">2160p 4K</string>
+    <string name="preset_video_1440p">1440p 2K</string>
+    <string name="preset_video_1080p">1080p HD</string>
+    <string name="preset_video_720p">720p HD</string>
+    <string name="preset_video_480p">480p SD</string>
+    <string name="preset_video_360p">360p Kompakt</string>
+    <string name="preset_video_240p">240p Sparsam</string>
+    <string name="preset_audio_mp3">MP3 Audio</string>
+    <string name="preset_audiobook_lrc">Hörbuch + LRC</string>
+    <string name="preset_audio_flac">FLAC Hi-Res</string>
+
+    <!-- 7 Subtitle Presets -->
+    <string name="sub_section_title">Separate Untertitel (.srt)</string>
+    <string name="sub_master_toggle">Separate .srt-Untertiteldatei aktivieren</string>
+    <string name="sub_preview_filename_label">Wird neben dem Video gespeichert als:</string>
+    <string name="sub_auto_subs_toggle">Automatische Untertitel einbeziehen (Auto-Subs)</string>
+    <string name="sub_preset_ar">Arabisch</string>
+    <string name="sub_preset_en">Englisch</string>
+    <string name="sub_preset_de">Deutsch</string>
+    <string name="sub_preset_ar_en">Arabisch + Englisch</string>
+    <string name="sub_preset_ar_de">Arabisch + Deutsch</string>
+    <string name="sub_preset_all">Alle (AR + EN + DE)</string>
+    <string name="sub_preset_none">Keine Untertitel</string>
+
+    <!-- 7 Audio Track Presets -->
+    <string name="audio_section_title">Tonspuren &amp; Multi-Stream</string>
+    <string name="audio_multistream_badge">Multi-Stream Mux (--audio-multistreams)</string>
+    <string name="audio_preset_original">Original</string>
+    <string name="audio_preset_ar">Arabisch</string>
+    <string name="audio_preset_en">Englisch</string>
+    <string name="audio_preset_de">Deutsch</string>
+    <string name="audio_preset_ar_en">Arabisch + Englisch</string>
+    <string name="audio_preset_ar_de">Arabisch + Deutsch</string>
+    <string name="audio_preset_all">Alle (AR + EN + DE)</string>
+
+    <!-- AI Quick Options -->
+    <string name="ai_quick_section_title">Nachbearbeitung / AI-Markierung</string>
+    <string name="ai_opt_skip">Überspringen</string>
+    <string name="ai_opt_srt_only">Nur AI-SRT</string>
+    <string name="ai_opt_dub_mp3">AI-Dub MP3</string>
+    <string name="ai_opt_both">Beides</string>
+
+    <!-- Save Folders -->
+    <string name="folder_section_title">Zielordner</string>
+    <string name="folder_downloads">Downloads</string>
+    <string name="folder_movies">Filme</string>
+    <string name="folder_courses">Kurse</string>
+    <string name="folder_custom">Eigener</string>
+    <string name="folder_pick_saf">Ordner wählen (SAF)</string>
+
+    <!-- YouTube Share BottomSheet -->
+    <string name="share_sheet_title">MediaForge Schnell-Download</string>
+    <string name="share_sheet_default_platform">Medien-Link</string>
+    <string name="share_sheet_filename_label">Dateiname (gleich wie .srt)</string>
+    <string name="share_sheet_direct_1080p_ar">Schnell-Download 1080p + Arabisch .srt (DIRECT)</string>
+    <string name="share_sheet_quality_title">Auflösung &amp; Exakte Größe</string>
+    <string name="share_sheet_chapters_badge">%1$d Kapitel</string>
+    <string name="share_sheet_start_download">Download starten</string>
+    <string name="share_sheet_start_download_size">Download starten • %1$s</string>
+    <string name="share_sheet_cancel">Abbrechen</string>
+    <string name="share_playlist_detected">Playlist-Link erkannt</string>
+    <string name="share_playlist_this_video">Nur dieses Video</string>
+    <string name="share_playlist_open_full">Gesamte Playlist öffnen</string>
+    <string name="share_clip_title">Videoabschnitt schneiden (FFmpeg)</string>
+    <string name="share_clip_off">Komplettes Video</string>
+    <string name="share_clip_start_label">Start (z. B. 00:30)</string>
+    <string name="share_clip_end_label">Ende (z. B. 02:15)</string>
+    <string name="share_container_title">Container</string>
+
+    <!-- Playlist Downloader Screen -->
+    <string name="playlist_title">Playlist-Downloader</string>
+    <string name="playlist_items_count">%1$d Videos gefunden</string>
+    <string name="playlist_select_all">Alle wählen</string>
+    <string name="playlist_clear_selection">Leeren</string>
+    <string name="playlist_range_hint">Bereich (z. B. 1-20, 25)</string>
+    <string name="playlist_apply_range">Anwenden</string>
+    <string name="playlist_use_subfolder">In eigenem Playlist-Unterordner speichern</string>
+    <string name="playlist_auto_numbering">Dateinamen automatisch nummerieren (01 - Titel)</string>
+    <string name="playlist_skip_downloaded">Bereits geladene Videos überspringen</string>
+    <string name="playlist_download_selected">Auswahl laden (%1$d)</string>
+
+    <!-- Browser Media Sniffer Screen -->
+    <string name="browser_title">Medien-Sniffer Browser</string>
+    <string name="browser_url_hint">Webadresse eingeben oder YouTube öffnen…</string>
+    <string name="browser_grab_detected">Erkannte Medien laden (%1$d)</string>
+    <string name="browser_grab_current_page">Aktuelle Seite laden</string>
+    <string name="browser_detected_title">Erkannte Streams &amp; Medien-Links</string>
+
+    <!-- Downloads & Library Screen (3 Tabs + Console Modal) -->
+    <string name="downloads_title">Downloads &amp; Mediathek</string>
+    <string name="downloads_tab_active">Aktiv</string>
+    <string name="downloads_tab_completed">Fertig</string>
+    <string name="downloads_tab_failed">Fehler</string>
+    <string name="downloads_open_console">Live-Konsole</string>
+    <string name="downloads_retry">Wiederholen</string>
+    <string name="downloads_share">Teilen</string>
+    <string name="downloads_srt_badge">.SRT</string>
+    <string name="downloads_empty_active">Aktuell keine laufenden Downloads</string>
+    <string name="downloads_empty_completed">Noch keine fertigen Dateien</string>
+    <string name="downloads_empty_failed">Keine fehlgeschlagenen Downloads</string>
+    <string name="library_clear_finished">Fertige leeren</string>
+    <string name="library_close_player">Player schließen</string>
+
+    <!-- Console Modal -->
+    <string name="console_title">Live yt-dlp &amp; FFmpeg Protokoll</string>
+    <string name="console_subtitle">Echtzeit-Ausgabe der nativen Engine in JetBrains Mono</string>
+    <string name="console_empty">Warte auf yt-dlp-, FFmpeg- und aria2c-Ausgabe…</string>
+    <string name="console_state_ready">BEREIT</string>
+    <string name="console_state_standby">STANDBY</string>
+    <string name="console_logs_copied">Konsolenprotokoll in Zwischenablage kopiert</string>
+
+    <!-- Download Statuses -->
+    <string name="status_queued">Eingereiht</string>
+    <string name="status_analyzing">Analysiere</string>
+    <string name="status_downloading">Lädt herunter</string>
+    <string name="status_processing_ffmpeg">FFmpeg-Muxing</string>
+    <string name="status_completed">Abgeschlossen</string>
+    <string name="status_failed">Fehlgeschlagen</string>
+    <string name="status_canceled">Abgebrochen</string>
+
+    <!-- AI Studio & Settings Screen -->
+    <string name="studio_title">AI Studio &amp; Einstellungen</string>
+    <string name="studio_subtitle">Untertitel-Workbench, yt-dlp Nightly-Updater, Codecs, Design &amp; Schrift</string>
+    <string name="studio_srt_workbench_title">Untertitel-Workbench (.srt / .lrc)</string>
+    <string name="studio_srt_workbench_empty">Noch keine .srt- oder .lrc-Dateien in MediaForge-Ordnern gefunden. Lade ein Video mit separaten Untertiteln, um den Text hier zu prüfen.</string>
+    <string name="studio_srt_refresh">Ordner scannen</string>
+    <string name="studio_srt_copy_text">Reintext kopieren</string>
+    <string name="studio_srt_copied">Untertiteltext kopiert</string>
+    <string name="studio_engine_card_title">yt-dlp Engine &amp; Codec-Optionen</string>
+    <string name="studio_update_nightly">yt-dlp Kern aktualisieren (NIGHTLY)</string>
+    <string name="studio_updating_nightly">Aktualisiere yt-dlp…</string>
+    <string name="studio_updated_nightly">Aktualisiert auf %1$s</string>
+    <string name="studio_up_to_date_nightly">Aktuell (%1$s)</string>
+    <string name="studio_allow_av01_title">AV01-Videocodec erlauben</string>
+    <string name="studio_allow_av01_subtitle">Standardmäßig deaktiviert für schnellere Wiedergabe und breite Kompatibilität.</string>
+    <string name="studio_cookies_title">Cookies-Dateipfad (cookies.txt)</string>
+    <string name="studio_cookies_hint">/storage/emulated/0/Download/cookies.txt</string>
+    <string name="studio_custom_folder_title">Eigener Unterordner</string>
+    <string name="studio_save_path">Speichern</string>
+    <string name="studio_theme_mode_title">Darstellungsmodus</string>
+    <string name="studio_mode_system">System</string>
+    <string name="studio_mode_light">Hell</string>
+    <string name="studio_mode_dark">Dunkel</string>
+    <string name="studio_mode_amoled">AMOLED</string>
+    <string name="studio_palette_title">Farbpalette</string>
+    <string name="studio_palette_rose">Rose Lavender &amp; Burgundy</string>
+    <string name="studio_palette_indigo">Midnight Indigo &amp; Teal</string>
+    <string name="studio_palette_emerald">Deep Emerald &amp; Amber</string>
+    <string name="studio_language_title">App-Sprache &amp; Leserichtung</string>
+    <string name="studio_language_subtitle">Sofortiger Wechsel über AppCompatDelegate ohne Neustart</string>
+    <string name="studio_arabic_font_title">Arabische Schriftart</string>
+    <string name="studio_font_cairo_tajawal">Cairo + Tajawal</string>
+    <string name="studio_font_ibm_plex">IBM Plex Arabic</string>
+    <string name="studio_font_scale_title">Dynamische Schriftgröße</string>
+    <string name="studio_specimen_title">Live-Typografie-Vorschau</string>
+    <string name="studio_specimen_heading">Präzise Typografie für Medien-Workflows</string>
+    <string name="studio_specimen_body">Plus Jakarta Sans für Überschriften, Inter für Fließtext und JetBrains Mono für Bitraten.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_downloads_name">MediaForge Downloads</string>
+    <string name="notification_channel_downloads_desc">Live-Fortschritt für yt-dlp-, FFmpeg- und aria2c-Hintergrundaufgaben</string>
+    <string name="notification_download_initializing">Initialisiere yt-dlp, FFmpeg &amp; aria2c…</string>
+    <string name="notification_download_progress">%1$d%% • %2$s • Restzeit %3$s</string>
+    <string name="notification_download_muxing">Verarbeite Audio/Video mit FFmpeg…</string>
+    <string name="notification_download_complete_title">Download abgeschlossen</string>
+    <string name="notification_download_complete_body">%1$s (%2$s)</string>
+    <string name="notification_download_failed_title">Download fehlgeschlagen</string>
+    <string name="notification_action_stop">Stopp</string>
+    <string name="notification_action_cancel_all">Alle abbrechen</string>
+
+    <!-- Error Messages -->
+    <string name="error_invalid_url">Bitte gib einen gültigen Medien-Link ein (YouTube, Playlist, Facebook, Instagram, TikTok, X oder VK).</string>
+    <string name="error_inspect_failed">Metadaten konnten nicht geladen werden. Prüfe Verbindung oder Link.</string>
+    <string name="error_engine_unavailable">Die native yt-dlp-Binärdatei ist für diese Gerätearchitektur nicht verfügbar.</string>
+    <string name="error_download_failed">Download fehlgeschlagen. Öffne die Live-Konsole für yt-dlp- &amp; FFmpeg-Details.</string>
+    <string name="error_clipboard_empty">Die Zwischenablage enthält keinen Link.</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_banner_art">MediaForge Klangwellen-Bannergrafik</string>
+    <string name="cd_paste_url">Link aus Zwischenablage einfügen</string>
+    <string name="cd_clear_url">Link-Eingabe leeren</string>
+    <string name="cd_cancel_download">Aktiven Download abbrechen</string>
+    <string name="cd_retry_download">Download erneut versuchen</string>
+    <string name="cd_play_media">Medium mit ExoPlayer abspielen</string>
+    <string name="cd_share_media">Geladene Datei teilen</string>
+    <string name="cd_delete_item">Download-Eintrag entfernen</string>
+    <string name="cd_copy_logs">Konsolenprotokoll kopieren</string>
+    <string name="cd_clear_logs">Konsolenprotokoll leeren</string>
+    <string name="cd_close_popup">Schnell-Download-Fenster schließen</string>
+    <string name="cd_open_share_preview">Transparentes Teilen-Popup öffnen</string>
+    <string name="cd_navigate_back">Zurück navigieren</string>
+    <string name="cd_browser_back">Vorherige Seite</string>
+    <string name="cd_browser_reload">Seite neu laden</string>
+    <string name="cd_open_folder">Zielordner öffnen</string>
+
+    <!-- Queue, Playlist, Cookies, Local Library, Player, Widget & Quick Settings -->
+    <string name="status_paused">Pausiert</string>
+    <string name="playlist_url_hint">YouTube-Playlist- oder Kanal-Link einfügen</string>
+    <string name="playlist_fetch_button">Playlist-Videos laden</string>
+    <string name="playlist_idle_prompt">Füge oben einen YouTube-Playlist- oder Kanal-Link ein, um alle Videos anzuzeigen.</string>
+    <string name="playlist_selected_counter">%1$d / %2$d gewählt</string>
+    <string name="playlist_hide_downloaded">Geladene ausblenden</string>
+    <string name="playlist_search_hint">Videos in der Playlist suchen…</string>
+    <string name="playlist_already_downloaded_badge">Bereits geladen</string>
+
+    <string name="downloads_pause_all">Alle pausieren</string>
+    <string name="downloads_resume_all">Alle fortsetzen</string>
+    <string name="downloads_clear_completed">Fertige leeren</string>
+    <string name="downloads_folder_path_copied">Ordnerpfad kopiert</string>
+    <string name="studio_concurrency_title">Parallele Downloads</string>
+    <string name="studio_concurrency_option">%1$d parallel</string>
+
+    <string name="cookies_manager_title">YouTube Cookie-Manager</string>
+    <string name="cookies_manager_short_label">YT-Cookies</string>
+    <string name="cookies_manager_subtitle">Bot-Prüfungen umgehen, altersbeschränkte Videos und höchste Bitraten mit verschlüsselten Netscape-Cookies freischalten.</string>
+    <string name="cookies_status_active">Cookies aktiv (%1$d Einträge)</string>
+    <string name="cookies_status_empty">Keine YouTube-Cookies konfiguriert</string>
+    <string name="cookies_method_import_title">1. Netscape cookies.txt importieren</string>
+    <string name="cookies_method_import_desc">Wähle eine Netscape-Cookie-Datei (.txt) vom Gerät. Wird mit Android Keystore AES-256-GCM verschlüsselt gespeichert.</string>
+    <string name="cookies_import_txt_button">cookies.txt importieren</string>
+    <string name="cookies_method_webview_title">2. Anmeldung im integrierten WebView</string>
+    <string name="cookies_method_webview_desc">Melde dich im integrierten WebView bei YouTube an und exportiere die Cookies automatisch im Netscape-Format für yt-dlp.</string>
+    <string name="cookies_open_webview_button">YouTube-Login öffnen</string>
+    <string name="cookies_webview_hint">Bei YouTube anmelden, dann Export tippen</string>
+    <string name="cookies_webview_ready">YouTube-Sitzung erkannt — Bereit zum Export</string>
+    <string name="cookies_export_button">Exportieren</string>
+    <string name="cookies_clear_button">Gespeicherte Cookies löschen</string>
+    <string name="cookies_saved_success">Verschlüsselte Cookies gespeichert</string>
+    <string name="cookies_invalid_error">Keine gültigen Netscape-Cookies gefunden.</string>
+    <string name="cookies_cleared_msg">Gespeicherte YouTube-Cookies gelöscht.</string>
+
+    <string name="local_library_title">Lokale Mediathek</string>
+    <string name="local_library_short_label">Mediathek</string>
+    <string name="local_library_search_hint">Geladene Videos &amp; Audios durchsuchen…</string>
+    <string name="local_library_filter_all">Alle</string>
+    <string name="local_library_filter_video">Videos</string>
+    <string name="local_library_filter_audio">Audio</string>
+    <string name="local_library_filter_srt">Mit SRT</string>
+    <string name="local_library_empty">Noch keine lokal geladenen Mediendateien gefunden.</string>
+
+    <string name="player_subtitles_title">Separate Untertitel (.SRT) &amp; Stil</string>
+    <string name="player_no_srt_found">Keine passende .srt-Datei neben diesem Video gefunden.</string>
+    <string name="player_audio_tracks_title">Eingebettete Audiospuren</string>
+    <string name="player_chapters_title">Kapitel (%1$d)</string>
+
+    <string name="widget_label">MediaForge Schnellleiste</string>
+    <string name="widget_description">Link einfügen &amp; laden, Playlist öffnen und aktive Downloads sehen.</string>
+    <string name="widget_active_count">%1$d aktiv</string>
+    <string name="widget_paste_download">Einfügen &amp; Laden</string>
+    <string name="widget_playlist">Playlist</string>
+
+    <string name="qs_tile_label">Link laden</string>
+    <string name="qs_tile_subtitle">MediaForge</string>
+    <string name="qs_tile_no_url_in_clipboard">Kopiere zuerst einen YouTube- oder Medien-Link.</string>
+
+    <!-- Rust AdBlock Shield & Ad-Free YouTube Browser -->
+    <string name="notification_channel_media_name">Hintergrundwiedergabe</string>
+    <string name="notification_channel_media_desc">Hält YouTube-Audio bei ausgeschaltetem Bildschirm oder im Hintergrund aktiv</string>
+    <string name="browser_bg_playback_title">Hintergrundwiedergabe</string>
+    <string name="browser_bg_playback_desc">YouTube-Audio bei gesperrtem Bildschirm oder in anderen Apps weiterspielen</string>
+    <string name="browser_bg_playback_active">Werbefreie Hintergrundwiedergabe aktiv</string>
+    <string name="browser_shields_title">Rust AdBlock-Schild</string>
+    <string name="browser_blocked_count_label">Blockierte Werbung &amp; Tracker in diesem Tab</string>
+    <string name="browser_blocked_short">%1$d blockiert</string>
+    <string name="browser_tabs_title">Offene Tabs (%1$d)</string>
+    <string name="browser_new_tab">Neuer Tab</string>
+    <string name="browser_download_video">Video laden</string>
+    <string name="browser_download_playlist">Playlist laden</string>
+    <string name="browser_pip_button">Bild-in-Bild</string>
+    <string name="browser_sync_cookies_button">Cookies sync</string>
+    <string name="browser_cookies_synced">YouTube-Cookies mit yt-dlp synchronisiert</string>
+
+    <string name="adblock_section_title">AdBlock-Schild (Rust AdBlock)</string>
+    <string name="adblock_section_subtitle">Natives brave/adblock-rust mit YouTube-Scriptlets &amp; .dat-Binärcache</string>
+    <string name="adblock_rules_count">%1$d aktive Regeln</string>
+    <string name="adblock_last_updated">Zuletzt aktualisiert: %1$s</string>
+    <string name="adblock_never_updated">Noch nicht aktualisiert — tippe auf Filter jetzt aktualisieren</string>
+    <string name="adblock_update_now">Filter jetzt aktualisieren</string>
+    <string name="adblock_updating">Filterlisten werden aktualisiert…</string>
+    <string name="adblock_lists_title">Aktive Filterlisten</string>
+    <string name="adblock_custom_rules_title">Eigene AdBlock-Regeln</string>
+    <string name="adblock_custom_rules_hint">||ads.example.com^\nyoutube.com##.promo-banner</string>
+    <string name="adblock_save_rules">Speichern &amp; neu aufbauen</string>
+    <string name="adblock_rules_saved">Eigene AdBlock-Regeln angewendet</string>
+</resources>

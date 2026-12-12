@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity & 4-Tab Navigation -->
+    <string name="app_name">MediaForge</string>
+    <string name="app_tagline">استوديو تحميل ومعالجة الوسائط بمحرك yt-dlp و FFmpeg و aria2c</string>
+    <string name="share_popup_label">التقاط سريع — MediaForge</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_browser">المتصفح</string>
+    <string name="nav_downloads">التنزيلات</string>
+    <string name="nav_studio">AI والإعدادات</string>
+
+    <!-- Splash & Engine Initialization -->
+    <string name="splash_initializing_engine">جاري تهيئة محرك yt-dlp و FFmpeg و aria2c…</string>
+    <string name="splash_engine_ready">المحرك الأصلي جاهز • %1$s</string>
+    <string name="splash_engine_fallback">العمل بوضع التوافق الاحتياطي</string>
+
+    <!-- 4-Step First-Launch Onboarding -->
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_back">السابق</string>
+    <string name="onboarding_finish">ابدأ استخدام MediaForge</string>
+    <string name="onboarding_step_indicator">الخطوة %1$d من 4</string>
+    <string name="onboarding_lang_title">اختر لغة التطبيق</string>
+    <string name="onboarding_lang_subtitle">معاينة فورية للواجهة والاتجاه (RTL / LTR) بدون إغلاق التطبيق.</string>
+    <string name="onboarding_theme_title">اختر المظهر والألوان</string>
+    <string name="onboarding_theme_subtitle">بدّل بين النهاري والليلي و AMOLED الأسود، واختر الباليت والخط المفضل.</string>
+    <string name="onboarding_share_title">قائمة المشاركة الفورية فوق يوتيوب</string>
+    <string name="onboarding_share_subtitle">اضغط مشاركة من يوتيوب أو تيك توك أو إنستغرام لتظهر قائمة MediaForge الشفافة مع الأحجام الدقيقة بالميجابايت وملفات .srt المنفصلة.</string>
+    <string name="onboarding_share_step_1">1. افتح أي فيديو في يوتيوب واضغط على «مشاركة»</string>
+    <string name="onboarding_share_step_2">2. اختر «التقاط سريع — MediaForge» من قائمة المشاركة</string>
+    <string name="onboarding_share_step_3">3. حدد الدقة والصوت وملف .srt المنفصل، وسيبدأ التحميل فورًا في الخلفية</string>
+    <string name="onboarding_perm_title">الصلاحيات ومجلد الحفظ</string>
+    <string name="onboarding_perm_subtitle">فعّل إشعارات تقدم التحميل وحدد مجلد الحفظ الافتراضي لملفاتك.</string>
+    <string name="onboarding_perm_notifications">السماح بالإشعارات</string>
+    <string name="onboarding_perm_notifications_granted">تم تفعيل الإشعارات</string>
+    <string name="onboarding_perm_storage">السماح بالوصول للتخزين</string>
+    <string name="onboarding_perm_storage_granted">تم منح صلاحية التخزين</string>
+
+    <!-- Home & Smart Router -->
+    <string name="home_smart_router_title">الموجّه الذكي للروابط</string>
+    <string name="home_url_hint">الصق رابط يوتيوب، قائمة تشغيل، فيسبوك، إنستغرام، تيك توك، X، أو VK…</string>
+    <string name="home_analyze_action">فحص وتوجيه الرابط</string>
+    <string name="home_analyzing">جاري حساب الأحجام والمسارات…</string>
+    <string name="home_open_playlist_action">فتح محمّل قوائم التشغيل</string>
+    <string name="home_social_unit_title">وحدة منصات التواصل (aria2c 16×)</string>
+    <string name="home_social_unit_subtitle">دعم فيسبوك وإنستغرام وتيك توك و X و VK بـ 16 اتصالاً متوازياً وتجاوز الحظر وتنظيف أسماء الملفات تلقائياً.</string>
+    <string name="home_social_download_action">تحميل سريع عبر aria2c 16×</string>
+    <string name="home_preview_share_sheet">فتح قائمة الخيارات المنبثقة</string>
+    <string name="home_recent_active_title">التنزيلات النشطة الآن</string>
+    <string name="home_view_all_downloads">عرض الكل</string>
+    <string name="forge_active_count_badge">%1$d نشط</string>
+    <string name="forge_empty_queue_title">لا توجد تنزيلات نشطة حالياً</string>
+    <string name="forge_empty_queue_subtitle">الصق أي رابط أعلاه أو شارك مباشرة من يوتيوب لبدء التحميل في الخلفية.</string>
+    <string name="forge_queued_banner">تم بدء التحميل عبر الخدمة الأمامية • %1$s</string>
+    <string name="forge_core_version">النواة %1$s</string>
+    <string name="forge_eta_label">المتبقي %1$s</string>
+
+    <!-- Format Preset Titles -->
+    <string name="preset_video_4k">2160p 4K</string>
+    <string name="preset_video_1440p">1440p 2K</string>
+    <string name="preset_video_1080p">1080p HD</string>
+    <string name="preset_video_720p">720p HD</string>
+    <string name="preset_video_480p">480p SD</string>
+    <string name="preset_video_360p">360p خفيف</string>
+    <string name="preset_video_240p">240p موفّر</string>
+    <string name="preset_audio_mp3">صوت MP3</string>
+    <string name="preset_audiobook_lrc">كتاب صوتي + LRC</string>
+    <string name="preset_audio_flac">FLAC نقي</string>
+
+    <!-- 7 Subtitle Presets -->
+    <string name="sub_section_title">الترجمات المنفصلة (.srt)</string>
+    <string name="sub_master_toggle">تفعيل ملف الترجمة المنفصل (.srt)</string>
+    <string name="sub_preview_filename_label">سيُحفظ بجانب الفيديو باسم:</string>
+    <string name="sub_auto_subs_toggle">تضمين الترجمة التلقائية (Auto-Subs)</string>
+    <string name="sub_preset_ar">العربية</string>
+    <string name="sub_preset_en">الإنجليزية</string>
+    <string name="sub_preset_de">الألمانية</string>
+    <string name="sub_preset_ar_en">عربي + إنجليزي</string>
+    <string name="sub_preset_ar_de">عربي + ألماني</string>
+    <string name="sub_preset_all">الكل (عربي + إنجليزي + ألماني)</string>
+    <string name="sub_preset_none">بدون ترجمة</string>
+
+    <!-- 7 Audio Track Presets -->
+    <string name="audio_section_title">المسارات الصوتية (Audio Tracks)</string>
+    <string name="audio_multistream_badge">دمج مسارات متعددة (--audio-multistreams)</string>
+    <string name="audio_preset_original">الأصلي</string>
+    <string name="audio_preset_ar">عربي</string>
+    <string name="audio_preset_en">إنجليزي</string>
+    <string name="audio_preset_de">ألماني</string>
+    <string name="audio_preset_ar_en">عربي + إنجليزي</string>
+    <string name="audio_preset_ar_de">عربي + ألماني</string>
+    <string name="audio_preset_all">الكل (3 مسارات)</string>
+
+    <!-- AI Quick Options -->
+    <string name="ai_quick_section_title">خيار ما بعد التحميل (AI)</string>
+    <string name="ai_opt_skip">تخطي</string>
+    <string name="ai_opt_srt_only">ترجمة SRT فقط</string>
+    <string name="ai_opt_dub_mp3">دبلجة MP3</string>
+    <string name="ai_opt_both">الاثنان معاً</string>
+
+    <!-- Save Folders -->
+    <string name="folder_section_title">مجلد الحفظ</string>
+    <string name="folder_downloads">التنزيلات</string>
+    <string name="folder_movies">الأفلام</string>
+    <string name="folder_courses">الكورسات</string>
+    <string name="folder_custom">مخصص</string>
+    <string name="folder_pick_saf">اختيار مجلد (SAF)</string>
+
+    <!-- YouTube Share BottomSheet -->
+    <string name="share_sheet_title">التقاط سريع — MediaForge</string>
+    <string name="share_sheet_default_platform">رابط وسائط</string>
+    <string name="share_sheet_filename_label">اسم الملف (مطابق لملف .srt)</string>
+    <string name="share_sheet_direct_1080p_ar">تحميل مباشر 1080p + ترجمة عربي .srt (DIRECT)</string>
+    <string name="share_sheet_quality_title">الدقة والحجم الدقيق</string>
+    <string name="share_sheet_chapters_badge">%1$d فصل</string>
+    <string name="share_sheet_start_download">بدء التحميل</string>
+    <string name="share_sheet_start_download_size">بدء التحميل • %1$s</string>
+    <string name="share_sheet_cancel">إلغاء</string>
+    <string name="share_playlist_detected">تم اكتشاف رابط قائمة تشغيل</string>
+    <string name="share_playlist_this_video">هذا الفيديو فقط</string>
+    <string name="share_playlist_open_full">فتح القائمة كاملة</string>
+    <string name="share_clip_title">قص جزء من الفيديو (FFmpeg)</string>
+    <string name="share_clip_off">الفيديو كامل</string>
+    <string name="share_clip_start_label">البداية (مثل 00:30)</string>
+    <string name="share_clip_end_label">النهاية (مثل 02:15)</string>
+    <string name="share_container_title">الصيغة</string>
+
+    <!-- Playlist Downloader Screen -->
+    <string name="playlist_title">محمّل قوائم التشغيل</string>
+    <string name="playlist_items_count">تم العثور على %1$d فيديو</string>
+    <string name="playlist_select_all">تحديد الكل</string>
+    <string name="playlist_clear_selection">إلغاء التحديد</string>
+    <string name="playlist_range_hint">نطاق مثل: 1-20, 25</string>
+    <string name="playlist_apply_range">تطبيق النطاق</string>
+    <string name="playlist_use_subfolder">حفظ في مجلد فرعي باسم القائمة</string>
+    <string name="playlist_auto_numbering">ترقيم تلقائي للملفات (01 - العنوان)</string>
+    <string name="playlist_skip_downloaded">تجاوز الفيديوهات المحمّلة مسبقاً</string>
+    <string name="playlist_download_selected">تحميل المحدد (%1$d)</string>
+
+    <!-- Browser Media Sniffer Screen -->
+    <string name="browser_title">المتصفح الصائد للوسائط</string>
+    <string name="browser_url_hint">أدخل رابط موقع أو تصفح يوتيوب…</string>
+    <string name="browser_grab_detected">التقاط الوسائط المكتشفة (%1$d)</string>
+    <string name="browser_grab_current_page">التقاط الصفحة الحالية</string>
+    <string name="browser_detected_title">الروابط والبثوث المكتشفة</string>
+
+    <!-- Downloads & Library Screen (3 Tabs + Console Modal) -->
+    <string name="downloads_title">التنزيلات والمكتبة</string>
+    <string name="downloads_tab_active">النشطة</string>
+    <string name="downloads_tab_completed">المكتملة</string>
+    <string name="downloads_tab_failed">الفاشلة</string>
+    <string name="downloads_open_console">السجل الحي</string>
+    <string name="downloads_retry">إعادة المحاولة</string>
+    <string name="downloads_share">مشاركة</string>
+    <string name="downloads_srt_badge">.SRT</string>
+    <string name="downloads_empty_active">لا توجد تنزيلات جارية حالياً</string>
+    <string name="downloads_empty_completed">لا توجد ملفات مكتملة بعد</string>
+    <string name="downloads_empty_failed">لا توجد تنزيلات فاشلة أو ملغاة</string>
+    <string name="library_clear_finished">مسح المنتهي</string>
+    <string name="library_close_player">إغلاق المشغّل</string>
+
+    <!-- Console Modal -->
+    <string name="console_title">سجل yt-dlp و FFmpeg الحي</string>
+    <string name="console_subtitle">مخرجات المحرك الأصلية المباشرة بخط JetBrains Mono</string>
+    <string name="console_empty">بانتظار مخرجات yt-dlp و FFmpeg و aria2c…</string>
+    <string name="console_state_ready">جاهز</string>
+    <string name="console_state_standby">استعداد</string>
+    <string name="console_logs_copied">تم نسخ سجل وحدة التحكم إلى الحافظة</string>
+
+    <!-- Download Statuses -->
+    <string name="status_queued">في الانتظار</string>
+    <string name="status_analyzing">جاري التحليل</string>
+    <string name="status_downloading">جاري التحميل</string>
+    <string name="status_processing_ffmpeg">معالجة FFmpeg</string>
+    <string name="status_completed">مكتمل</string>
+    <string name="status_failed">فشل التحميل</string>
+    <string name="status_canceled">تم الإلغاء</string>
+
+    <!-- AI Studio & Settings Screen -->
+    <string name="studio_title">استوديو AI والإعدادات</string>
+    <string name="studio_subtitle">إدارة ملفات الترجمة، تحديث نواة yt-dlp، الترميز، المظهر والخطوط</string>
+    <string name="studio_srt_workbench_title">منصة ملفات الترجمة المحمّلة (.srt / .lrc)</string>
+    <string name="studio_srt_workbench_empty">لم يتم العثور على ملفات .srt أو .lrc بعد. حمّل أي فيديو مع ترجمة منفصلة لمراجعتها ونسخ نصها النظيف هنا.</string>
+    <string name="studio_srt_refresh">فحص المجلدات</string>
+    <string name="studio_srt_copy_text">نسخ النص الصافي</string>
+    <string name="studio_srt_copied">تم نسخ نص الترجمة إلى الحافظة</string>
+    <string name="studio_engine_card_title">إعدادات نواة yt-dlp والترميز</string>
+    <string name="studio_update_nightly">تحديث نواة yt-dlp (NIGHTLY)</string>
+    <string name="studio_updating_nightly">جاري التحديث…</string>
+    <string name="studio_updated_nightly">تم التحديث إلى %1$s</string>
+    <string name="studio_up_to_date_nightly">النواة محدثة (%1$s)</string>
+    <string name="studio_allow_av01_title">السماح بترميز AV01</string>
+    <string name="studio_allow_av01_subtitle">مُعطّل افتراضياً لضمان سرعة فك التشفير وتوافق المشغلات.</string>
+    <string name="studio_cookies_title">مسار ملف الكوكيز (cookies.txt)</string>
+    <string name="studio_cookies_hint">/storage/emulated/0/Download/cookies.txt</string>
+    <string name="studio_custom_folder_title">اسم المجلد المخصص</string>
+    <string name="studio_save_path">حفظ</string>
+    <string name="studio_theme_mode_title">وضع الإضاءة</string>
+    <string name="studio_mode_system">النظام</string>
+    <string name="studio_mode_light">نهاري</string>
+    <string name="studio_mode_dark">ليلي</string>
+    <string name="studio_mode_amoled">AMOLED أسود</string>
+    <string name="studio_palette_title">باليت الألوان</string>
+    <string name="studio_palette_rose">Rose Lavender &amp; Burgundy</string>
+    <string name="studio_palette_indigo">Midnight Indigo &amp; Teal</string>
+    <string name="studio_palette_emerald">Deep Emerald &amp; Amber</string>
+    <string name="studio_language_title">لغة التطبيق واتجاه الواجهة</string>
+    <string name="studio_language_subtitle">تبديل فوري عبر AppCompatDelegate بدون إغلاق قسري</string>
+    <string name="studio_arabic_font_title">خط الواجهة العربية</string>
+    <string name="studio_font_cairo_tajawal">Cairo + Tajawal</string>
+    <string name="studio_font_ibm_plex">IBM Plex Arabic</string>
+    <string name="studio_font_scale_title">معامل تكبير الخط</string>
+    <string name="studio_specimen_title">معاينة حية للخطوط والبيانات</string>
+    <string name="studio_specimen_heading">عنوان تجريبي بتصميم عربي أنيق ومتوازن</string>
+    <string name="studio_specimen_body">نصوص واضحة ومريحة للقراءة تتكيف فورياً مع معامل تكبير الخط واتجاه الواجهة من اليمين إلى اليسار.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_downloads_name">تنزيلات MediaForge</string>
+    <string name="notification_channel_downloads_desc">تقدم التحميل والمعالجة الحية عبر yt-dlp و FFmpeg و aria2c في الخلفية</string>
+    <string name="notification_download_initializing">جاري تهيئة yt-dlp و FFmpeg و aria2c…</string>
+    <string name="notification_download_progress">%1$d%% • %2$s • المتبقي %3$s</string>
+    <string name="notification_download_muxing">جاري دمج الصوت والفيديو عبر FFmpeg…</string>
+    <string name="notification_download_complete_title">اكتمل التحميل بنجاح</string>
+    <string name="notification_download_complete_body">%1$s (%2$s)</string>
+    <string name="notification_download_failed_title">تعذّر إكمال التحميل</string>
+    <string name="notification_action_stop">إيقاف</string>
+    <string name="notification_action_cancel_all">إلغاء الكل</string>
+
+    <!-- Error Messages -->
+    <string name="error_invalid_url">يرجى إدخال رابط وسائط صحيح (يوتيوب، قائمة تشغيل، فيسبوك، إنستغرام، تيك توك، X، أو VK).</string>
+    <string name="error_inspect_failed">تعذّر فحص بيانات الرابط. تحقق من الاتصال بالإنترنت أو صحة الرابط.</string>
+    <string name="error_engine_unavailable">الملف التنفيذي yt-dlp غير متاح على معمارية هذا الجهاز.</string>
+    <string name="error_download_failed">فشل التحميل. افتح السجل الحي لمراجعة تفاصيل yt-dlp و FFmpeg.</string>
+    <string name="error_clipboard_empty">لا يوجد رابط منسوخ في الحافظة حالياً.</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_banner_art">تصميم موجة صوتية لافتتاحية MediaForge</string>
+    <string name="cd_paste_url">لصق الرابط من الحافظة</string>
+    <string name="cd_clear_url">مسح حقل الرابط</string>
+    <string name="cd_cancel_download">إلغاء التحميل النشط</string>
+    <string name="cd_retry_download">إعادة محاولة التحميل</string>
+    <string name="cd_play_media">تشغيل المقطع عبر ExoPlayer</string>
+    <string name="cd_share_media">مشاركة الملف المحفوظ</string>
+    <string name="cd_delete_item">حذف عنصر التحميل</string>
+    <string name="cd_copy_logs">نسخ سجلات وحدة التحكم</string>
+    <string name="cd_clear_logs">مسح سجلات وحدة التحكم</string>
+    <string name="cd_close_popup">إغلاق نافذة المشاركة السريعة</string>
+    <string name="cd_open_share_preview">معاينة نافذة المشاركة الشفافة</string>
+    <string name="cd_navigate_back">العودة</string>
+    <string name="cd_browser_back">الصفحة السابقة</string>
+    <string name="cd_browser_reload">تحديث الصفحة</string>
+    <string name="cd_open_folder">فتح مجلد الحفظ</string>
+
+    <!-- Queue, Playlist, Cookies, Local Library, Player, Widget & Quick Settings -->
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="playlist_url_hint">الصق رابط قائمة تشغيل أو قناة يوتيوب</string>
+    <string name="playlist_fetch_button">جلب فيديوهات القائمة</string>
+    <string name="playlist_idle_prompt">الصق رابط أي قائمة تشغيل أو قناة يوتيوب بالأعلى لعرض جميع الفيديوهات.</string>
+    <string name="playlist_selected_counter">تم تحديد %1$d / %2$d</string>
+    <string name="playlist_hide_downloaded">إخفاء المحمّل مسبقاً</string>
+    <string name="playlist_search_hint">بحث بالاسم داخل القائمة…</string>
+    <string name="playlist_already_downloaded_badge">محمّل مسبقاً</string>
+
+    <string name="downloads_pause_all">إيقاف الكل</string>
+    <string name="downloads_resume_all">استئناف الكل</string>
+    <string name="downloads_clear_completed">مسح المكتمل</string>
+    <string name="downloads_folder_path_copied">تم نسخ مسار المجلد</string>
+    <string name="studio_concurrency_title">التحميل المتزامن</string>
+    <string name="studio_concurrency_option">%1$d مهام</string>
+
+    <string name="cookies_manager_title">مدير كوكيز يوتيوب</string>
+    <string name="cookies_manager_short_label">كوكيز يوتيوب</string>
+    <string name="cookies_manager_subtitle">لتجنب رسائل التحقق من البوت وفتح الفيديوهات المقيدة بالسن وأعلى الجودات مع حفظ مشفّر.</string>
+    <string name="cookies_status_active">الكوكيز مفعّلة (%1$d سجل)</string>
+    <string name="cookies_status_empty">لا توجد كوكيز محفوظة حالياً</string>
+    <string name="cookies_method_import_title">1. استيراد ملف كوكيز Netscape (.txt)</string>
+    <string name="cookies_method_import_desc">اختر ملف cookies.txt بصيغة Netscape من ذاكرة الهاتف ليتم تشفيره وحفظه تلقائياً لتمريره إلى yt-dlp.</string>
+    <string name="cookies_import_txt_button">استيراد ملف cookies.txt</string>
+    <string name="cookies_method_webview_title">2. تسجيل الدخول عبر متصفح مدمج</string>
+    <string name="cookies_method_webview_desc">سجّل دخولك إلى يوتيوب داخل المتصفح الآمن ثم اضغط تصدير لتحويل الكوكيز تلقائياً بصيغة Netscape وحفظها مشفّرة.</string>
+    <string name="cookies_open_webview_button">فتح صفحة تسجيل دخول يوتيوب</string>
+    <string name="cookies_webview_hint">سجّل الدخول إلى يوتيوب ثم اضغط تصدير</string>
+    <string name="cookies_webview_ready">تم اكتشاف الجلسة — جاهز للتصدير</string>
+    <string name="cookies_export_button">تصدير وحفظ</string>
+    <string name="cookies_clear_button">مسح الكوكيز المحفوظة</string>
+    <string name="cookies_saved_success">تم حفظ وتشفير الكوكيز بنجاح</string>
+    <string name="cookies_invalid_error">لم يتم العثور على كوكيز صالحة بصيغة Netscape.</string>
+    <string name="cookies_cleared_msg">تم مسح كوكيز يوتيوب المحفوظة.</string>
+
+    <string name="local_library_title">المكتبة المحلية والمشغّل</string>
+    <string name="local_library_short_label">المكتبة</string>
+    <string name="local_library_search_hint">بحث في الفيديوهات والصوتيات المحمّلة…</string>
+    <string name="local_library_filter_all">الكل</string>
+    <string name="local_library_filter_video">فيديو</string>
+    <string name="local_library_filter_audio">صوت</string>
+    <string name="local_library_filter_srt">بترجمة SRT</string>
+    <string name="local_library_empty">لا توجد ملفات وسائط محمّلة محلياً بعد.</string>
+
+    <string name="player_subtitles_title">الترجمة المنفصلة (.SRT) والتنسيق</string>
+    <string name="player_no_srt_found">لم يتم العثور على ملف .srt مطابق بجانب هذا الفيديو.</string>
+    <string name="player_audio_tracks_title">المسارات الصوتية المدمجة</string>
+    <string name="player_chapters_title">فصول الفيديو (%1$d)</string>
+
+    <string name="widget_label">شريط MediaForge السريع</string>
+    <string name="widget_description">لصق رابط وتحميل، تحميل قائمة تشغيل، ومتابعة عداد التنزيلات النشطة.</string>
+    <string name="widget_active_count">%1$d نشط</string>
+    <string name="widget_paste_download">لصق وتحميل</string>
+    <string name="widget_playlist">قائمة تشغيل</string>
+
+    <string name="qs_tile_label">التقاط رابط</string>
+    <string name="qs_tile_subtitle">MediaForge</string>
+    <string name="qs_tile_no_url_in_clipboard">انسخ رابط يوتيوب أو وسائط أولاً.</string>
+
+    <!-- Rust AdBlock Shield & Ad-Free YouTube Browser -->
+    <string name="notification_channel_media_name">التشغيل في الخلفية</string>
+    <string name="notification_channel_media_desc">يبقي صوت فيديوهات يوتيوب يعمل في الخلفية عند إغلاق الشاشة</string>
+    <string name="browser_bg_playback_title">التشغيل في الخلفية</string>
+    <string name="browser_bg_playback_desc">استمرار تشغيل صوت يوتيوب عند إغلاق الشاشة أو استخدام تطبيقات أخرى</string>
+    <string name="browser_bg_playback_active">التشغيل الصوتي الخلفي بدون إعلانات نشط</string>
+    <string name="browser_shields_title">درع منع الإعلانات (Rust)</string>
+    <string name="browser_blocked_count_label">الإعلانات والمتتبعات المحجوبة في هذه الصفحة</string>
+    <string name="browser_blocked_short">%1$d محجوب</string>
+    <string name="browser_tabs_title">التبويبات المفتوحة (%1$d)</string>
+    <string name="browser_new_tab">تبويب جديد</string>
+    <string name="browser_download_video">تحميل الفيديو</string>
+    <string name="browser_download_playlist">تحميل القائمة</string>
+    <string name="browser_pip_button">صورة داخل صورة</string>
+    <string name="browser_sync_cookies_button">مزامنة الكوكيز</string>
+    <string name="browser_cookies_synced">تمت مزامنة كوكيز يوتيوب مع yt-dlp</string>
+
+    <string name="adblock_section_title">درع منع الإعلانات (Rust AdBlock)</string>
+    <string name="adblock_section_subtitle">محرك brave/adblock-rust الأصلي مع سكربتلتس يوتيوب وكاش .dat فوري</string>
+    <string name="adblock_rules_count">%1$d قاعدة نشطة</string>
+    <string name="adblock_last_updated">آخر تحديث: %1$s</string>
+    <string name="adblock_never_updated">لم يتم التحديث بعد — اضغط تحديث الفلاتر الآن</string>
+    <string name="adblock_update_now">تحديث الفلاتر الآن</string>
+    <string name="adblock_updating">جاري تحديث قوائم الفلاتر…</string>
+    <string name="adblock_lists_title">قوائم الفلاتر المفعّلة</string>
+    <string name="adblock_custom_rules_title">قواعد حجب مخصصة</string>
+    <string name="adblock_custom_rules_hint">||ads.example.com^\nyoutube.com##.promo-banner</string>
+    <string name="adblock_save_rules">حفظ وإعادة بناء المحرك</string>
+    <string name="adblock_rules_saved">تم حفظ وتطبيق قواعد الحجب المخصصة</string>
+</resources>

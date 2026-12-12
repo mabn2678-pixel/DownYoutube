@@ -1,0 +1,6 @@
+{
+  "name": "MediaForge",
+  "description": "Native Kotlin & Jetpack Compose media toolkit with yt-dlp, FFmpeg, aria2c, Material 3 adaptive themes, and translucent share overlay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

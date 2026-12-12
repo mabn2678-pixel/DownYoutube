@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold monochrome play-download emblem centered inside 66dp safe zone for Android 13+ themed icons -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,30 L34,78 L76,54 Z M42,43 L62,54 L42,65 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,40 L35,40 L35,60 L41,60 L32,71 L23,60 L29,60 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,42 C76,42 78,45 78,49 L78,59 C78,63 76,66 73,66 L73,61 C74.5,61 75,59.5 75,58 L75,50 C75,48.5 74.5,47 73,47 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81,36 C85,36 87,40 87,46 L87,62 C87,68 85,72 81,72 L81,67 C82.8,67 83.5,65 83.5,62 L83.5,46 C83.5,43 82.8,41 81,41 Z" />
+</vector>

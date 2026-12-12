@@ -56,12 +56,13 @@ pub extern "system" fn Java_com_mohamed_mediaforge_core_adblock_AdblockRustEngin
     let resources_raw = read_jstring(&mut env, resources_json).unwrap_or_default();
 
     let mut filter_set = FilterSet::new(false);
-    filter_set.add_filters(rules.lines(), ParseOptions::default());
+    let rule_lines: Vec<&str> = rules.lines().collect();
+    filter_set.add_filters(&rule_lines, ParseOptions::default());
     let mut engine = Engine::from_filter_set(filter_set, true);
 
     if !resources_raw.trim().is_empty() {
         if let Ok(parsed_resources) = serde_json::from_str::<Vec<Resource>>(&resources_raw) {
-            engine.use_resources(parsed_resources);
+            engine.use_resources(&parsed_resources);
         }
     }
 
@@ -88,7 +89,10 @@ pub extern "system" fn Java_com_mohamed_mediaforge_core_adblock_AdblockRustEngin
 
     let serialized_bytes = match ENGINE.read() {
         Ok(guard) => match guard.as_ref() {
-            Some(engine) => engine.serialize(),
+            Some(engine) => match engine.serialize_raw() {
+                Ok(bytes) => bytes,
+                Err(_) => return JNI_FALSE,
+            },
             None => return JNI_FALSE,
         },
         Err(_) => return JNI_FALSE,

@@ -38,7 +38,6 @@ jobs:
             NDK_DIR=$(ls -d "${ANDROID_HOME}/ndk/"* 2>/dev/null | sort -V | tail -n 1 || true)
           fi
           if [ -z "$NDK_DIR" ]; then
-            echo "Installing Android NDK via sdkmanager..."
             yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" "ndk;27.2.12479018"
             NDK_DIR="${ANDROID_HOME}/ndk/27.2.12479018"
           fi
@@ -50,6 +49,7 @@ jobs:
         run: |
           mkdir -p app/src/main/jniLibs
           cd rust/adblock_jni
+          rm -f Cargo.lock
           cargo ndk \
             -t arm64-v8a \
             -t armeabi-v7a \

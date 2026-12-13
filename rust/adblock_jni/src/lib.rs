@@ -62,7 +62,7 @@ pub extern "system" fn Java_com_mohamed_mediaforge_core_adblock_AdblockRustEngin
 
     if !resources_raw.trim().is_empty() {
         if let Ok(parsed_resources) = serde_json::from_str::<Vec<Resource>>(&resources_raw) {
-            engine.use_resources(&parsed_resources);
+            engine.use_resources(parsed_resources);
         }
     }
 
